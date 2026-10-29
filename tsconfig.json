@@ -1,15 +1,12 @@
 {
   "compilerOptions": {
-    "outDir": "./dist",
     "target": "es2025",
     "lib": ["es2025"],
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "resolveJsonModule": true,
-    "pretty": true,
-    "sourceMap": true,
-    "declaration": false,
-    "importHelpers": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedIndexedAccess": true,
@@ -19,7 +16,6 @@
     "skipLibCheck": true,
     "verbatimModuleSyntax": true,
     "erasableSyntaxOnly": true,
-    "rewriteRelativeImportExtensions": true,
     "types": ["bun-types"]
   },
   "include": ["src", "scripts", "test"],
