@@ -10,3 +10,16 @@ coverageDir = "./coverage"
 # Only install package versions published at least 2 days ago
 minimumReleaseAge = 172800
 auto = "disable"
+
+[fmt]
+singleQuote = true
+htmlWhitespaceSensitivity = "ignore"
+printWidth = 80
+sortImports = true
+ignorePatterns = [
+  "**/__snapshots__/**",
+  "test/fixtures/**",
+  "bun.lock",
+  "docs/**",
+  ".claude/skills/**",
+]
