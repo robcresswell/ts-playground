@@ -9,27 +9,25 @@
     "t": "AGENT=1 bun --no-orphans --no-addons test --parallel --concurrent",
     "coverage": "AGENT=1 bun --no-orphans --no-addons test --coverage --parallel --concurrent",
     "start": "NODE_ENV=production bun --no-orphans --no-addons  --enable-source-maps .",
-    "lint": "bun --parallel oxlint \"bun fmt --check\" \"bun check\"",
-    "lint:fix": "oxlint --fix && bun fmt"
+    "lint": "bun --parallel \"bun lint --no-script\" \"bun fmt --check\"",
+    "lint:fix": "bun lint --no-script --fix && bun fmt"
   },
   "devDependencies": {
-    "bun-types": "^1.4.5",
-    "oxlint": "^1.96.0",
-    "oxlint-tsgolint": "^7.0.2009"
+    "bun-types": "^1.5.0"
   },
   "devEngines": {
     "packageManager": {
       "name": "bun",
-      "version": ">=1.4.5",
+      "version": ">=1.5.0",
       "onFail": "error"
     },
     "runtime": {
       "name": "bun",
-      "version": ">=1.4.5",
+      "version": ">=1.5.0",
       "onFail": "error"
     }
   },
   "engines": {
-    "bun": ">=1.4.5"
+    "bun": ">=1.5.0"
   }
 }

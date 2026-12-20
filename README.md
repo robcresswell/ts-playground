@@ -1,7 +1,7 @@
 # TS Playground
 
 > [!NOTE]
-> Requires [bun](https://bun.com/docs/installation) to be installed
+> Requires [Bun](https://bun.com/docs/installation) 1.5.0 or later
 
 ```sh
 bun install --frozen-lockfile
@@ -21,6 +21,9 @@ to the project; run `bun dev` to get a live reload dev server that watches
 
 Run `bun test` to run the tests, using
 [Bun's built-in test runner](https://bun.com/docs/test).
+
+Run `bun run lint` to check lint rules, types, and formatting. Use
+`bun run lint:fix` to apply safe fixes and format the code.
 
 ## Tips
 

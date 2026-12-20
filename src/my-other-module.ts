@@ -1,3 +1,3 @@
 export async function myFunction() {
-  console.log('Hello, World!');
+  await Bun.write(Bun.stdout, 'Hello, World!\n');
 }

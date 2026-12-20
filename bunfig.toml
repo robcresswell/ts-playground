@@ -11,6 +11,20 @@ coverageDir = "./coverage"
 minimumReleaseAge = 172800
 auto = "disable"
 
+[lint]
+typeAware = true
+typeCheck = true
+reportUnusedDisableDirectives = "error"
+
+[lint.categories]
+correctness = "error"
+suspicious = "error"
+perf = "error"
+
+[lint.rules]
+curly = ["error", "all"]
+arrow-body-style = ["error", "always"]
+
 [fmt]
 singleQuote = true
 htmlWhitespaceSensitivity = "ignore"
